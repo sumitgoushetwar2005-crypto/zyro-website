@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <Zyro>My Mobile Website</Zyro>
+
+  <style>
+    body {
+      background-color: lightyellow;
+      text-align: center;
+      font-family: Arial;
+    }
+
+    button {
+      padding: 10px;
+      font-size: 16px;
+      background-color: pink;
+      border: none;
+      border-radius: 5px;
+    }
+  </style>
+
+</head>
+<body>
+
+  <h1>My First Mobile Website 📱</h1>
+  <p>Made on phone 😎</p>
+
+  <button onclick="showMessage()">Click Me</button>
+
+  <script>
+    function showMessage() {
+      alert("my first website  🔥");
+    }
+  </script>
+
+</body>
+</html>
